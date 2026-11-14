@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>TRUEAUTOS - Soluciones Digitales</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Módulo de Gestión de Vehículos - TRUEAUTOS</h1>
+        
+        <h2>Registrar Nuevo Vehículo (Método POST)</h2>
+        <form action="VehiculoServlet" method="POST">
+            <label>Placa:</label><br>
+            <input type="text" name="placa" required><br><br>
+            
+            <label>Modelo:</label><br>
+            <input type="text" name="modelo" required><br><br>
+            
+            <label>Tipo de Motor (Ej: HEV / EV / Gasolina):</label><br>
+            <input type="text" name="tipoMotor" required><br><br>
+            
+            <label>Cliente:</label><br>
+            <input type="text" name="cliente" required><br><br>
+            
+            <label>Estado del Vehículo:</label><br>
+            <input type="text" name="estado" required><br><br>
+            
+            <input type="submit" value="Guardar Vehículo">
+        </form>
+
+        <hr>
+
+        <h2>Consultar Inventario (Método GET)</h2>
+        <form action="VehiculoServlet" method="GET">
+            <input type="submit" value="Listar Vehículos">
+        </form>
+    </body>
+</html>
