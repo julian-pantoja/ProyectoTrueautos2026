@@ -4,9 +4,25 @@
         <title>TRUEAUTOS - Soluciones Digitales</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            .encabezado-marca {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                margin-bottom: 16px;
+            }
+            .logo-empresa {
+                height: 205px;
+                width: auto;
+                object-fit: contain;
+            }
+        </style>
     </head>
-    <body>
-        <h1>Módulo de Gestión de Vehículos - TRUEAUTOS</h1>
+            <body>
+        <div class="encabezado-marca">
+            <img src="img/LOGO.jpeg" alt="Logo TRUEAUTOS" class="logo-empresa">
+            <h1>Módulo de Gestión de Vehículos - TRUEAUTOS</h1>
+        </div>
         
         <h2>Registrar Nuevo Vehículo (Método POST)</h2>
         <form action="VehiculoServlet" method="POST">
@@ -34,5 +50,10 @@
         <form action="VehiculoServlet" method="GET">
             <input type="submit" value="Listar Vehículos">
         </form>
-    </body>
-</html>
+        
+            <hr>
+            <a href="OrdenServicioServlet">Gestionar Órdenes de Servicio</a>
+        </body>
+    </html>
+   
+
